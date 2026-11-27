@@ -3,6 +3,8 @@
 Dashboard Flask que acompanha a evolução do preço de veículos na **Tabela FIPE**,
 com dados guardados em um **PostgreSQL da Aiven.io**. Um pipeline no **GitHub Actions**
 testa o código, constrói a imagem Docker, publica no GHCR e faz o deploy no **Render**.
+<img width="1950" height="1080" alt="image" src="https://github.com/user-attachments/assets/758761c7-dfbb-4631-a524-8b7cefd278b1" />
+
  
 Adaptação do laboratório original (dados do Banco Central) para outra fonte de dados abertos.
  
